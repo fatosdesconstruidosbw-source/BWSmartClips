@@ -1,7 +1,7 @@
 # Política de Privacidade do BWSmartClips
 
 **Vigência:** 30/11/2026  
-**Responsável:** Brendon Eduardo Rodrigues, CPF 126.883.449-19, Rolândia/PR, Brasil  
+**Responsável:** Brendon Eduardo Rodrigues, Rolândia/PR, Brasil  
 **Contato:** bwsmartapps@gmail.com
 
 Esta política explica quais dados o aplicativo BWSmartClips ("app") trata, por que e com quem eles podem ser compartilhados. Ela segue a Lei Geral de Proteção de Dados (Lei 13.709/2018, "LGPD") e as regras da Microsoft Store.

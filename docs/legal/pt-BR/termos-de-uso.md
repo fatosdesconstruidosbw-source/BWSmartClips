@@ -1,6 +1,6 @@
 # Termos de Uso do BWSmartClips
 
-**Vigência:** 30/11/2026
+**Vigência:** 30/11/2026  
 **Fornecedor:** Brendon Eduardo Rodrigues, CPF 126.883.449-19, Rolândia/PR, Brasil — bwsmartapps@gmail.com
 
 Ao instalar ou usar o BWSmartClips ("app"), você concorda com estes Termos, com a [Licença de Uso do Software](licenca-de-uso.md) e com a [Política de Privacidade](politica-de-privacidade.md). Se não concordar, não use o app.

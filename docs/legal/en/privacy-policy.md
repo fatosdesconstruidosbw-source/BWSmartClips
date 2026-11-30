@@ -1,7 +1,7 @@
 # BWSmartClips Privacy Policy
 
-**Effective date:** November 30, 2026
-**Controller:** Brendon Eduardo Rodrigues, CPF 126.883.449-19, Rolândia, Paraná, Brazil
+**Effective date:** November 30, 2026  
+**Controller:** Brendon Eduardo Rodrigues, CPF 126.883.449-19, Rolândia, Paraná, Brazil  
 **Contact:** bwsmartapps@gmail.com
 
 This policy explains which data the BWSmartClips app ("app") handles, why, and with whom it may be shared. It follows Brazil's General Data Protection Law (Law 13,709/2018, "LGPD") and the Microsoft Store policies.

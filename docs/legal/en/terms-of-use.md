@@ -1,6 +1,6 @@
 # BWSmartClips Terms of Use
 
-**Effective date:** November 30, 2026
+**Effective date:** November 30, 2026  
 **Provider:** Brendon Eduardo Rodrigues, CPF 126.883.449-19, Rolândia, Paraná, Brazil — bwsmartapps@gmail.com
 
 By installing or using BWSmartClips ("app"), you agree to these Terms, to the [End-User License Agreement](end-user-license-agreement.md) and to the [Privacy Policy](privacy-policy.md). If you do not agree, do not use the app.

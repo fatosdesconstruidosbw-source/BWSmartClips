@@ -1,6 +1,6 @@
 # BWSmartClips End-User License Agreement (EULA)
 
-**Effective date:** November 30, 2026
+**Effective date:** November 30, 2026  
 **Licensor:** Brendon Eduardo Rodrigues, CPF 126.883.449-19, Rolândia, Paraná, Brazil ("we")
 
 This is an agreement between you and us for the use of the BWSmartClips software, including its updates, interface, documentation and accompanying files ("Software"). The Software is **licensed, not sold**. It is protected by Brazilian Law 9,609/1998 (Software Law), Law 9,610/1998 (Copyright) and international treaties.

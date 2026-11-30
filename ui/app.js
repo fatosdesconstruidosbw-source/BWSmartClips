@@ -1025,7 +1025,7 @@ function maybeFirstTour() {
 // ------------------------------------------------------------- edição, licença e documentos
 
 // E-mail público de suporte (o mesmo informado no Partner Center). Também aparece nos documentos.
-const SUPPORT_EMAIL = "";
+const SUPPORT_EMAIL = "bwsmartapps@gmail.com";
 let edition = null;
 
 function openUrl(url) {

@@ -14,8 +14,8 @@ LEGAL = ROOT / "docs" / "legal"
 TOOLS = [
     # nome, licença, uso, edições, observação PT, observação EN
     ("FFmpeg (build \"essentials\" de gyan.dev)", "GPL-3.0-or-later", "Store e direta",
-     "Programa separado, executado pelo app. Código-fonte correspondente: https://ffmpeg.org/download.html e configuração da build em https://www.gyan.dev/ffmpeg/builds/ ; também enviamos uma cópia do código-fonte da versão incluída a quem pedir por e-mail, por 3 anos.",
-     "Separate program run by the app. Corresponding source: https://ffmpeg.org/download.html and build configuration at https://www.gyan.dev/ffmpeg/builds/ ; we will also send a copy of the source of the included version to anyone who asks by e-mail, for 3 years."),
+     "Programa separado, executado pelo app. Código-fonte correspondente: https://ffmpeg.org/download.html e configuração da build em https://www.gyan.dev/ffmpeg/builds/ ; também enviamos uma cópia do código-fonte da versão incluída a quem pedir por e-mail (bwsmartapps@gmail.com), por 3 anos.",
+     "Separate program run by the app. Corresponding source: https://ffmpeg.org/download.html and build configuration at https://www.gyan.dev/ffmpeg/builds/ ; we will also send a copy of the source of the included version to anyone who asks by e-mail (bwsmartapps@gmail.com), for 3 years."),
     ("whisper.cpp (ggml-org)", "MIT", "Store e direta", "https://github.com/ggml-org/whisper.cpp", "https://github.com/ggml-org/whisper.cpp"),
     ("llama.cpp e ggml (ggml-org), CPU e Vulkan", "MIT", "Store e direta", "https://github.com/ggml-org/llama.cpp", "https://github.com/ggml-org/llama.cpp"),
     ("yt-dlp", "Unlicense", "somente direta (download por link)", "https://github.com/yt-dlp/yt-dlp", "https://github.com/yt-dlp/yt-dlp"),

@@ -1,8 +1,8 @@
 # Política de Privacidade do BWSmartClips
 
-**Vigência:** [DATA DE PUBLICAÇÃO]
-**Responsável:** [NOME DO TITULAR OU RAZÃO SOCIAL], [CPF/CNPJ], [CIDADE/UF], Brasil
-**Contato:** [E-MAIL DE SUPORTE]
+**Vigência:** 30/11/2026
+**Responsável:** Brendon Eduardo Rodrigues, CPF 126.883.449-19, Rolândia/PR, Brasil
+**Contato:** bwsmartapps@gmail.com
 
 Esta política explica quais dados o aplicativo BWSmartClips ("app") trata, por que e com quem eles podem ser compartilhados. Ela segue a Lei Geral de Proteção de Dados (Lei 13.709/2018, "LGPD") e as regras da Microsoft Store.
 
@@ -46,7 +46,7 @@ Nós não vendemos, alugamos nem compartilhamos dados pessoais com ninguém.
 
 ## 5. Seus direitos (LGPD, art. 18)
 
-Você pode pedir confirmação de tratamento, acesso, correção, anonimização, portabilidade, eliminação, informação sobre compartilhamento e revogação de consentimento. Como quase todos os dados ficam só no seu computador, você mesmo pode acessá-los e apagá-los. Para os dados que você nos enviou por e-mail, escreva para [E-MAIL DE SUPORTE]. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).
+Você pode pedir confirmação de tratamento, acesso, correção, anonimização, portabilidade, eliminação, informação sobre compartilhamento e revogação de consentimento. Como quase todos os dados ficam só no seu computador, você mesmo pode acessá-los e apagá-los. Para os dados que você nos enviou por e-mail, escreva para bwsmartapps@gmail.com. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).
 
 ## 6. Segurança
 

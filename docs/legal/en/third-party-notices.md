@@ -8,7 +8,7 @@ Rights granted to users by licenses such as GPL and MPL remain fully in effect f
 
 | Tool | License | Edition | Notes |
 |---|---|---|---|
-| FFmpeg (build "essentials" de gyan.dev) | GPL-3.0-or-later | Store and direct | Separate program run by the app. Corresponding source: https://ffmpeg.org/download.html and build configuration at https://www.gyan.dev/ffmpeg/builds/ ; we will also send a copy of the source of the included version to anyone who asks by e-mail, for 3 years. |
+| FFmpeg (build "essentials" de gyan.dev) | GPL-3.0-or-later | Store and direct | Separate program run by the app. Corresponding source: https://ffmpeg.org/download.html and build configuration at https://www.gyan.dev/ffmpeg/builds/ ; we will also send a copy of the source of the included version to anyone who asks by e-mail (bwsmartapps@gmail.com), for 3 years. |
 | whisper.cpp (ggml-org) | MIT | Store and direct | https://github.com/ggml-org/whisper.cpp |
 | llama.cpp e ggml (ggml-org), CPU e Vulkan | MIT | Store and direct | https://github.com/ggml-org/llama.cpp |
 | yt-dlp | Unlicense | direct only (link download) | https://github.com/yt-dlp/yt-dlp |

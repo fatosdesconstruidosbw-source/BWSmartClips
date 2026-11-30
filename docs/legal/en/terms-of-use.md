@@ -1,7 +1,7 @@
 # BWSmartClips Terms of Use
 
-**Effective date:** [PUBLICATION DATE]
-**Provider:** [OWNER NAME OR COMPANY NAME], [TAX ID], [CITY/STATE], Brazil — [SUPPORT E-MAIL]
+**Effective date:** November 30, 2026
+**Provider:** Brendon Eduardo Rodrigues, CPF 126.883.449-19, Rolândia, Paraná, Brazil — bwsmartapps@gmail.com
 
 By installing or using BWSmartClips ("app"), you agree to these Terms, to the [End-User License Agreement](end-user-license-agreement.md) and to the [Privacy Policy](privacy-policy.md). If you do not agree, do not use the app.
 
@@ -33,7 +33,7 @@ The app is provided "as is". To the extent permitted by law, including Brazil's 
 
 ## 7. Support and updates
 
-Support is offered at [SUPPORT E-MAIL]. Updates are delivered through the Microsoft Store. We may change or remove features to comply with the law, Microsoft Store rules or for security.
+Support is offered at bwsmartapps@gmail.com. Updates are delivered through the Microsoft Store. We may change or remove features to comply with the law, Microsoft Store rules or for security.
 
 ## 8. Termination
 

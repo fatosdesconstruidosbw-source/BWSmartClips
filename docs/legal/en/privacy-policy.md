@@ -1,8 +1,8 @@
 # BWSmartClips Privacy Policy
 
-**Effective date:** [PUBLICATION DATE]
-**Controller:** [OWNER NAME OR COMPANY NAME], [TAX ID], [CITY/STATE], Brazil
-**Contact:** [SUPPORT E-MAIL]
+**Effective date:** November 30, 2026
+**Controller:** Brendon Eduardo Rodrigues, CPF 126.883.449-19, Rolândia, Paraná, Brazil
+**Contact:** bwsmartapps@gmail.com
 
 This policy explains which data the BWSmartClips app ("app") handles, why, and with whom it may be shared. It follows Brazil's General Data Protection Law (Law 13,709/2018, "LGPD") and the Microsoft Store policies.
 
@@ -46,7 +46,7 @@ We do not sell, rent or share personal data with anyone.
 
 ## 5. Your rights (LGPD, art. 18)
 
-You may request confirmation of processing, access, correction, anonymization, portability, deletion, information about sharing and withdrawal of consent. Since almost all data stays on your computer, you can access and delete it yourself. For data you sent us by e-mail, write to [SUPPORT E-MAIL]. You may also file a complaint with Brazil's National Data Protection Authority (ANPD).
+You may request confirmation of processing, access, correction, anonymization, portability, deletion, information about sharing and withdrawal of consent. Since almost all data stays on your computer, you can access and delete it yourself. For data you sent us by e-mail, write to bwsmartapps@gmail.com. You may also file a complaint with Brazil's National Data Protection Authority (ANPD).
 
 ## 6. Security
 

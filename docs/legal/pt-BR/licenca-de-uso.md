@@ -1,7 +1,7 @@
 # Licença de Uso do Software BWSmartClips (EULA)
 
-**Vigência:** [DATA DE PUBLICAÇÃO]
-**Licenciante:** [NOME DO TITULAR OU RAZÃO SOCIAL], [CPF/CNPJ], [CIDADE/UF], Brasil ("nós")
+**Vigência:** 30/11/2026
+**Licenciante:** Brendon Eduardo Rodrigues, CPF 126.883.449-19, Rolândia/PR, Brasil ("nós")
 
 Este é um contrato entre você e nós sobre o uso do software BWSmartClips, incluindo suas atualizações, interface, documentação e os modelos e arquivos que o acompanham ("Software"). O Software é **licenciado, não vendido**. Ele é protegido pela Lei 9.609/1998 (Lei de Software), pela Lei 9.610/1998 (Direitos Autorais) e por tratados internacionais.
 

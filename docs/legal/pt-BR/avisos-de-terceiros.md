@@ -8,7 +8,7 @@ Para componentes sob licenças que dão direitos ao usuário (por exemplo GPL e 
 
 | Ferramenta | Licença | Edição | Observação |
 |---|---|---|---|
-| FFmpeg (build "essentials" de gyan.dev) | GPL-3.0-or-later | Store e direta | Programa separado, executado pelo app. Código-fonte correspondente: https://ffmpeg.org/download.html e configuração da build em https://www.gyan.dev/ffmpeg/builds/ ; também enviamos uma cópia do código-fonte da versão incluída a quem pedir por e-mail, por 3 anos. |
+| FFmpeg (build "essentials" de gyan.dev) | GPL-3.0-or-later | Store e direta | Programa separado, executado pelo app. Código-fonte correspondente: https://ffmpeg.org/download.html e configuração da build em https://www.gyan.dev/ffmpeg/builds/ ; também enviamos uma cópia do código-fonte da versão incluída a quem pedir por e-mail (bwsmartapps@gmail.com), por 3 anos. |
 | whisper.cpp (ggml-org) | MIT | Store e direta | https://github.com/ggml-org/whisper.cpp |
 | llama.cpp e ggml (ggml-org), CPU e Vulkan | MIT | Store e direta | https://github.com/ggml-org/llama.cpp |
 | yt-dlp | Unlicense | somente direta (download por link) | https://github.com/yt-dlp/yt-dlp |

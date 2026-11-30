@@ -1,7 +1,7 @@
 # Termos de Uso do BWSmartClips
 
-**Vigência:** [DATA DE PUBLICAÇÃO]
-**Fornecedor:** [NOME DO TITULAR OU RAZÃO SOCIAL], [CPF/CNPJ], [CIDADE/UF], Brasil — [E-MAIL DE SUPORTE]
+**Vigência:** 30/11/2026
+**Fornecedor:** Brendon Eduardo Rodrigues, CPF 126.883.449-19, Rolândia/PR, Brasil — bwsmartapps@gmail.com
 
 Ao instalar ou usar o BWSmartClips ("app"), você concorda com estes Termos, com a [Licença de Uso do Software](licenca-de-uso.md) e com a [Política de Privacidade](politica-de-privacidade.md). Se não concordar, não use o app.
 
@@ -33,7 +33,7 @@ O app é fornecido "no estado em que se encontra". Dentro do permitido pela lei,
 
 ## 7. Suporte e atualizações
 
-Oferecemos suporte por [E-MAIL DE SUPORTE]. Atualizações são distribuídas pela Microsoft Store. Podemos alterar ou remover funções para cumprir a lei, as regras da Microsoft Store ou por segurança.
+Oferecemos suporte por bwsmartapps@gmail.com. Atualizações são distribuídas pela Microsoft Store. Podemos alterar ou remover funções para cumprir a lei, as regras da Microsoft Store ou por segurança.
 
 ## 8. Encerramento
 

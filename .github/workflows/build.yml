@@ -136,9 +136,25 @@ jobs:
           npx --yes esbuild@0.24.2 ui/style.css --minify --outfile=ui/style.css --allow-overwrite
       - name: Instalar tauri-cli
         run: cargo install tauri-cli --version "^2" --locked
+      - name: Identidade da Store
+        shell: pwsh
+        run: |
+          # store/identity.json traz a identidade do Partner Center; variáveis do repositório têm prioridade.
+          $id = Get-Content store/identity.json -Raw | ConvertFrom-Json
+          $vals = @{
+            STORE_IDENTITY_NAME = "${{ vars.STORE_IDENTITY_NAME }}"
+            STORE_PUBLISHER = "${{ vars.STORE_PUBLISHER }}"
+            STORE_PUBLISHER_DISPLAY_NAME = "${{ vars.STORE_PUBLISHER_DISPLAY_NAME }}"
+            STORE_ID = "${{ vars.STORE_ID }}"
+          }
+          foreach ($k in @($vals.Keys)) {
+            $v = $vals[$k]; if (-not $v) { $v = $id.$k }
+            if (-not $v) { throw "Falta $k em store/identity.json" }
+            "$k=$v" >> $env:GITHUB_ENV
+            Write-Host "$k = $v"
+          }
+          "BWSC_STORE_ID=$($vals.STORE_ID ? $vals.STORE_ID : $id.STORE_ID)" >> $env:GITHUB_ENV
       - name: Compilar edição Store
-        env:
-          BWSC_STORE_ID: ${{ vars.STORE_ID }}
         run: cargo tauri build --no-bundle --features store -- --no-default-features
       - name: Montar MSIX
         id: msix
@@ -147,9 +163,7 @@ jobs:
           $ver = (Get-Content src-tauri/tauri.conf.json -Raw | ConvertFrom-Json).version
           $exe = Get-ChildItem target/release -File -Filter *.exe | Where-Object { $_.Name -match '^(bwsmartclips-app|BWSmartClips)\.exe$' } | Select-Object -First 1
           if (-not $exe) { Get-ChildItem target/release -File -Filter *.exe; throw "executável da edição Store não encontrado" }
-          $name = "${{ vars.STORE_IDENTITY_NAME }}"; if (-not $name) { $name = "BWSmartClips.Teste" }
-          $pub = "${{ vars.STORE_PUBLISHER }}"; if (-not $pub) { $pub = "CN=BWSmartClips Teste" }
-          $disp = "${{ vars.STORE_PUBLISHER_DISPLAY_NAME }}"; if (-not $disp) { $disp = "BWSmartClips" }
+          $name = $env:STORE_IDENTITY_NAME; $pub = $env:STORE_PUBLISHER; $disp = $env:STORE_PUBLISHER_DISPLAY_NAME
           ./store/build-msix.ps1 -AppExe $exe.FullName -Version $ver -IdentityName $name -Publisher $pub -PublisherDisplayName $disp -TestSign
       - name: Instalar o pacote e rodar o autoteste
         shell: pwsh

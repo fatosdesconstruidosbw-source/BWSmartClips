@@ -1,0 +1,7 @@
+{
+  "_comment": "Identidade do app no Partner Center (Gerenciamento de produto → Identidade do produto). Não são dados secretos. Variáveis do GitHub com os mesmos nomes, se existirem, têm prioridade.",
+  "STORE_IDENTITY_NAME": "BWSmartApps.BWSmartClips",
+  "STORE_PUBLISHER": "CN=213D4BC7-CCCF-4859-ACB0-4F1FF7D43C35",
+  "STORE_PUBLISHER_DISPLAY_NAME": "BWSmartApps",
+  "STORE_ID": "9N8N79X849G9"
+}

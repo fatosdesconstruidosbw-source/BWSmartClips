@@ -22,20 +22,12 @@ Por que MSIX: só pacotes MSIX usam a cobrança, a licença e as atualizações 
    - `Package/Properties/PublisherDisplayName`
    - **Store ID** (ex.: `9NXXXXXXXXXX`)
 
-## Passo 2 — Configurar o GitHub para gerar o pacote com a sua identidade
+## Passo 2 — Identidade no pacote
 
-GitHub → repositório → **Settings → Secrets and variables → Actions → Variables → New repository variable**. Crie:
-
-| Variável | Valor |
-|---|---|
-| `STORE_IDENTITY_NAME` | Package/Identity/Name |
-| `STORE_PUBLISHER` | Package/Identity/Publisher (com o `CN=`) |
-| `STORE_PUBLISHER_DISPLAY_NAME` | PublisherDisplayName |
-| `STORE_ID` | Store ID (o botão "Abrir na Microsoft Store" do app usa esse valor) |
-
-Depois: **Actions → Build → Run workflow** (no branch que será publicado). Baixe o artefato **BWSmartClips-MicrosoftStore-MSIX**.
-
-Sem essas variáveis o pacote sai com uma identidade de teste e **o Partner Center recusa o envio**.
+A identidade do BWSmartClips já está gravada em `store/identity.json` (Name `BWSmartApps.BWSmartClips`, Publisher
+`CN=213D4BC7-CCCF-4859-ACB0-4F1FF7D43C35`, PublisherDisplayName `BWSmartApps`, Store ID `9N8N79X849G9`). O GitHub Actions
+usa esses valores em toda compilação. Se um dia mudarem, edite esse arquivo (ou crie variáveis do repositório com os
+mesmos nomes, que têm prioridade). Baixe o artefato **BWSmartClips-MicrosoftStore-MSIX** da última compilação.
 
 ## Passo 3 — Preencher os documentos
 

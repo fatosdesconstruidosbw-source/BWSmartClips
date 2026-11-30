@@ -5,7 +5,7 @@ Formato: cada versão tem uma seção `## [X.Y.Z] - AAAA-MM-DD`. O texto da seç
 
 ## [Não lançado]
 
-## [1.4.0] - 2026-11-28
+## [1.4.1] - 2026-11-30
 
 ### Novidades
 - **Edição Microsoft Store** (pacote MSIX): compra única com licença vitalícia pela própria Store, ferramentas de vídeo e
